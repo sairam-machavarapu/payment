@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+pdfplumber
+pandas
+openpyxl
+scikit-learn
+joblib
+reportlab
+fpdf2
+python-dateutil
+pymongo
